@@ -30,4 +30,4 @@ Một chiếc đệm lò xo gấm Hanvico có vẻ bề ngoài với độ dày 
 
 Chiếc đệm bao gồm 7 lớp tiện ích bao gồm 2 lớp bông tấm PE cùng 3 lớp mút, lớp vải gấm, lớp tiện ích để tạo nên sự mềm mại, thoải mái và êm ái. Công nghệ sản xuất trên chính dây chuyền vô cùng hiện đại với hệ thống lò xo túi, lớp vải gấm Cps chống cháy hiện đại. Sản phẩm đệm lò xo túi có khả năng bảo mật tối đa tiếng ồn, là sự kết hợp giữa các lớp PE, lớp cao su tự nhiên với hệ thống lò xo thông minh.
 Chiếc đệm đang được bán tại Đệm Xinh với mức giá trên dưới 6 triệu đồng tùy kích thước.
-Với những gợi ý về các sản phẩm [đệm lò xo Hanvico](https://demloxo.info/san-pham/dem-lo-xo-hanvico.html) giá rẻ rất được khách hàng yêu thích tại Đệm Xinh. Chúc quý khách có thể dễ dàng lựa chọn được một sản phẩm đệm lò xo Hanvico phù hợp với nhu cầu sử dụng của gia đình mình.
+Với những gợi ý về các sản phẩm đệm lò xo Hanvico [https://demloxo.info/san-pham/dem-lo-xo-hanvico.html](https://demloxo.info/san-pham/dem-lo-xo-hanvico.html) giá rẻ rất được khách hàng yêu thích tại Đệm Xinh. Chúc quý khách có thể dễ dàng lựa chọn được một sản phẩm đệm lò xo Hanvico phù hợp với nhu cầu sử dụng của gia đình mình.
