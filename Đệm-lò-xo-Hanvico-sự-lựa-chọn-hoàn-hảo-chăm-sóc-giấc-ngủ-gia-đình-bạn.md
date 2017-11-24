@@ -4,7 +4,7 @@ Hanvico là một thương hiệu chăn ga gối đệm đến từ Hàn Quốc,
 
 ## Đệm lò xo Hanvico có giá hợp lý với người tiêu dùng Việt
 
-Nếu bạn nghĩ giá của một chiếc đệm lò xo sẽ rất cao chắc chắn bạn sẽ phải suy nghĩ lại với sản phẩm của Hanvico. Vào thị trường Việt Nam từ năm 1999 các sản phẩm của nhà sản xuất này hướng tới người tiêu dùng Việt Nam là chủ yếu với tiêu chí đầu tiên đó là giá cả phù hợp với mức thu nhập của người tiêu dùng. Cụ thể giá một [sản phẩm đệm lò xo Hanvico](https://demxinh.vn/category/dem-lo-xo/dem-lo-xo-hanvico/) ở mức 3 triệu đồng đến 10 triệu đồng rất phù hợp với đa phần những người có mức thu nhập trung bình tại Việt Nam.
+Nếu bạn nghĩ giá của một chiếc đệm lò xo sẽ rất cao chắc chắn bạn sẽ phải suy nghĩ lại với sản phẩm của Hanvico. Vào thị trường Việt Nam từ năm 1999 các sản phẩm của nhà sản xuất này hướng tới người tiêu dùng Việt Nam là chủ yếu với tiêu chí đầu tiên đó là giá cả phù hợp với mức thu nhập của người tiêu dùng. Cụ thể giá một sản phẩm đệm lò xo Hanvico [https://demxinh.vn/category/dem-lo-xo/dem-lo-xo-hanvico/](https://demxinh.vn/category/dem-lo-xo/dem-lo-xo-hanvico/) ở mức 3 triệu đồng đến 10 triệu đồng rất phù hợp với đa phần những người có mức thu nhập trung bình tại Việt Nam.
 
 Không chỉ có giá cả, với khí hậu 4 mùa như tại Việt Nam các sản phẩm chăn ga gối đệm cũng phải đáp ứng được sự thay đổi của thời tiết để đảm bảo độ bền, sự thoải mái cho người sử dụng.
 
@@ -16,7 +16,7 @@ Sản phẩm của Hanvico thiết kế đơn giản, tinh tế không quá màu
 
 Đa dạng mẫu sản phẩm và dòng đệm lò xo cho khách hàng lựa chọn: Dạng đệm lò xo túi Hanvico, lò xo giàn, dòng đệm Fesh Ever, dòng đệm Royal Adward, dòng đệm lò xo gấm, dòng đệm lò xo kháng khuẩn,... có tới 13 dòng sản phẩm cho bạn lựa chọn khi đến hệ thống cửa hàng của Đệm Xinh và mua sản phẩm của Hanvico.
 
-Các sản phẩm [đệm lò xo Hanvico](https://hanvico.org/san-pham/dem-lo-xo-hanvico.html) sử dụng chất liệu 100% nhập khẩu từ Hàn Quốc, sản phẩm được bảo hành dài hạn, độ bền lâu, nằm không phải lật đệm, tuổi thọ của các sản phẩm đệm của nhà sản xuất này cũng lâu hơn mức trung bình.
+Các sản phẩm đệm lò xo Hanvico [https://hanvico.org/san-pham/dem-lo-xo-hanvico.html](https://hanvico.org/san-pham/dem-lo-xo-hanvico.html) sử dụng chất liệu 100% nhập khẩu từ Hàn Quốc, sản phẩm được bảo hành dài hạn, độ bền lâu, nằm không phải lật đệm, tuổi thọ của các sản phẩm đệm của nhà sản xuất này cũng lâu hơn mức trung bình.
 
 Với nhiều ưu điểm như trên, các sản phẩm đệm lò xo Hanvico thường được lựa chọn sử dụng cho các nhà nghỉ, khách sạn, resort, khu nghỉ dưỡng cao cấp.
 
